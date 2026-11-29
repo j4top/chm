@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "customhandmodel",
+	"version": "${version}",
+	"name": "Custom Hand Model",
+	"description": "A mod to fully customize your first-person hands, item positions, and combat animations.",
+	"authors": [
+		"visoxd"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/customhandmodel/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"me.visoxd.customhandmodel.CustomHandModel"
+		]
+	},
+	"mixins": [
+		"customhandmodel.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
